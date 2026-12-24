@@ -14,7 +14,7 @@ Outside of technology, I collect watches, fragrances, and memories.
 
 ### Tech Stack
 
-[![My Skills](https://skillicons.dev/icons?i=python,ts,js,react,nextjs,tailwind,nodejs,express,postgres,mongodb,docker,git&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=py,cpp,java,js,ts,r,html,css,pytorch,tensorflow,sklearn,anaconda,react,nextjs,express,nodejs,flask,mongodb,postgres,git,docker,linux&perline=11&theme=dark)](https://skillicons.dev)
 
 ### Connect
 
