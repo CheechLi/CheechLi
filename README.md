@@ -1,16 +1,19 @@
-## Hi there 👋
+![Cheech Li](./assets/banner.png)
+# Hey, I'm Cheech.
 
-<!--
-**CheechLi/CheechLi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an Artificial Intelligence student at Purdue University,
+interested in machine learning, software engineering, and
+building meaningful products.
 
-Here are some ideas to get you started:
+### Currently
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Researching personalized healthcare interventions using AI at Purdue.
+- Leading eight developers and designers at Hack the Future.
+- Building software for student organizations at ClubRecruiter.
+- Practicing competitive programming through Codeforces and LeetCode.
+
+Previously, I worked as a Machine Intelligence Intern at Draper.
+
+### Beyond the screen
+
+I collect watches, fragrances, and memories.
