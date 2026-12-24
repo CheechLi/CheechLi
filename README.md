@@ -12,9 +12,13 @@ I'm interested in machine learning, software engineering, and product developmen
 
 Outside of technology, I collect watches, fragrances, and memories.
 
-### Tech Stack
+### Technologies I Use
 
-[![My Skills](https://skillicons.dev/icons?i=py,cpp,java,js,ts,r,html,css,pytorch,tensorflow,sklearn,anaconda,react,nextjs,express,nodejs,flask,mongodb,postgres,git,docker,linux&perline=11&theme=dark)](https://skillicons.dev)
+[![Primary Technologies](https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,anaconda,mongodb,express,react,nodejs,git&theme=dark)](https://skillicons.dev)
+
+**Additional Technologies**
+
+[![Additional Technologies](https://skillicons.dev/icons?i=cpp,java,js,ts,r,nextjs,flask,postgres,docker,linux&theme=dark)](https://skillicons.dev)
 
 ### Connect
 
