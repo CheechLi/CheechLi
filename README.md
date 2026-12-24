@@ -1,19 +1,21 @@
-![Cheech Li](./assets/banner.png)
-# Hey, I'm Cheech.
+![Cheech Li](./assets/Banner.png)
 
-I'm an Artificial Intelligence student at Purdue University,
-interested in machine learning, software engineering, and
-building meaningful products.
+### About Me
 
-### Currently
+I'm interested in machine learning, software engineering, and product development.
 
-- Researching personalized healthcare interventions using AI at Purdue.
-- Leading eight developers and designers at Hack the Future.
-- Building software for student organizations at ClubRecruiter.
-- Practicing competitive programming through Codeforces and LeetCode.
+- Researching AI-driven healthcare interventions at [Purdue University](https://www.purdue.edu/).
+- Leading eight developers and designers at [Hack the Future](https://htfpurdue.org/).
+- Building recruitment software for student organizations at [ClubRecruiter](https://clubrecruiter.app/).
+- Incoming Teaching Assistant for CS 17600 — Data Engineering in Python.
+- Previously a Machine Intelligence Intern at [Draper](https://www.draper.com/).
 
-Previously, I worked as a Machine Intelligence Intern at Draper.
+Outside of technology, I collect watches, fragrances, and memories.
 
-### Beyond the screen
+### Tech Stack
 
-I collect watches, fragrances, and memories.
+[![My Skills](https://skillicons.dev/icons?i=python,ts,js,react,nextjs,tailwind,nodejs,express,postgres,mongodb,docker,git&theme=dark)](https://skillicons.dev)
+
+### Connect
+
+[LinkedIn](https://www.linkedin.com/in/yingqili/) · [Portfolio]() · [Email](mailto:yingqili280@gmail.com)
